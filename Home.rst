@@ -9,8 +9,8 @@ involves two basic components:
 The hope is that this approach will make it easier - at least in some
 cases - to use rope from various other tools.
 
-.. toc:: Starting places
+.. toctree::
 
-  <traad_server>
-  <elisp>
+  traad_server
+  elisp
 
