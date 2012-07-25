@@ -9,9 +9,9 @@ involves two basic components:
 The hope is that this approach will make it easier - at least in some
 cases - to use rope from various other tools.
 
-.. toctree::
-  :maxdepth: 1
+Starting places
+===============
 
-  traad_server
-  elisp
+ * `The traad server <traad_server.rst>`_
+ * `Emacs lisp API <elisp.rst>`_
 
