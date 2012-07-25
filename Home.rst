@@ -12,6 +12,6 @@ cases - to use rope from various other tools.
 Starting places
 ===============
 
- * `The traad server <traad_server.rst>`_
- * `Emacs lisp API <elisp.rst>`_
+ * `The traad server <wiki/traad_server.rst>`_
+ * `Emacs lisp API <wiki/elisp.rst>`_
 
