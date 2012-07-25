@@ -10,6 +10,7 @@ The hope is that this approach will make it easier - at least in some
 cases - to use rope from various other tools.
 
 .. toctree::
+  :maxdepth: 1
 
   traad_server
   elisp
