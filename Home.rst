@@ -9,7 +9,7 @@ involves two basic components:
 The hope is that this approach will make it easier - at least in some
 cases - to use rope from various other tools.
 
-.. contents:: Starting places
+.. toc:: Starting places
 
   <traad_server>
   <elisp>
