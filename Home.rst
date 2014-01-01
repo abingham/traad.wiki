@@ -12,7 +12,7 @@ cases - to use rope from various other tools.
 Starting places
 ===============
 
- * `Installation <wiki/installation.rst>`_
+ * `Installation <installation>`_
  * `Basic usage <wiki/basic_usage.rst>`_
  * `Using with virtualenv <wiki/virtualenv.rst>`_
  ..
