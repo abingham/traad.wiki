@@ -15,6 +15,4 @@ Starting places
  * `Installation <wiki/installation>`_
  * `Basic usage <wiki/basic_usage>`_
  * `Using with virtualenv <wiki/virtualenv>`_
- ..
-    * `The traad server <wiki/traad_server>`_
-    * `Emacs lisp API <wiki/elisp>`_
+ 
