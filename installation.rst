@@ -1,5 +1,6 @@
-Installation
-============
+==============
+ Installation
+==============
 
 Traad installation involves both server and client components. Each is
 discussed separately.
