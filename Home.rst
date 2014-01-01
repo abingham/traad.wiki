@@ -13,8 +13,8 @@ Starting places
 ===============
 
  * `Installation <wiki/installation>`_
- * `Basic usage <wiki/basic_usage.rst>`_
- * `Using with virtualenv <wiki/virtualenv.rst>`_
+ * `Basic usage <wiki/basic_usage>`_
+ * `Using with virtualenv <wiki/virtualenv>`_
  ..
-    * `The traad server <wiki/traad_server.rst>`_
-    * `Emacs lisp API <wiki/elisp.rst>`_
+    * `The traad server <wiki/traad_server>`_
+    * `Emacs lisp API <wiki/elisp>`_
