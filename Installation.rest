@@ -12,8 +12,15 @@ To install the Python parts of traad, just use the standard setup.py::
 This will install the server components, including the server program
 ``traad``.
 
-emacs client components
------------------------
+emacs client components from packages
+-------------------------------------
+
+The simplest way to install the emacs client code is with the emacs package system.
+
+emacs client components from source
+-----------------------------------
+
+If you can't or don't want to use the emacs package, then you can install directly from the source code.
 
 To install the elisp components, copy ``elisp/traad.el`` into your
 emacs load-path and call ``(require 'traad)`` somewhere in your emacs
