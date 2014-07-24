@@ -45,4 +45,7 @@ refactoring.
 
 In general, you'll probably want to configure emacs to automatically
 refresh buffers for you. This way the changes caused by the
-refactorings will appear in your buffers.
+refactorings will appear in your buffers. See the ``auto-revert-mode``
+support in emacs.
+
+See `the emacs client page <wiki/elisp>`_ for more information.
