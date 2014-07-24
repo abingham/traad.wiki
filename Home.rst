@@ -13,6 +13,9 @@ Starting places
 ===============
 
  * `Installation <wiki/installation>`_
+
  * `Basic usage <wiki/basic_usage>`_
-   * `Emacs client <wiki/elisp>`_
+
+    * `Emacs client <wiki/elisp>`_
+
  * `Using with virtualenv <wiki/virtualenv>`_
