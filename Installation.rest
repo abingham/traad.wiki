@@ -15,7 +15,17 @@ This will install the server components, including the server program
 emacs client components from packages
 -------------------------------------
 
-The simplest way to install the emacs client code is with the emacs package system. Just install the ``traad`` package.
+The simplest way to install the emacs client code is with the emacs
+package system. Just install the ``traad`` package.
+
+The ``traad`` package also has a few dependencies that you may need to
+install:
+
+ * cl
+ * deferred
+ * json
+ * request
+ * request-deferred
 
 emacs client components from source
 -----------------------------------

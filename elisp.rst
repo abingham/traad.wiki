@@ -10,6 +10,15 @@ melpa configured, you can add it to your package sources like this::
 
    (add-to-list 'package-archives '("melpa" . "http://melpa.milkbox.net/packages/"))
 
+``traad.el`` depends on the following packages which you also need to
+install if you don't already have them:
+
+ * cl
+ * deferred
+ * json
+ * request
+ * request-deferred
+
 Quickstart
 ==========
 
