@@ -4,13 +4,16 @@ discussed separately.
 Python server components
 ------------------------
 
-To install the Python parts of traad, just use the standard setup.py::
+To install the Python parts of traad, you can use a number of methods. The first – and for most people simplest – option is to use pip::
+
+    pip install traad
+
+If you need/want to install from source, just use the standard setup.py included with the repository::
 
   cd <traad source directory>
   python setup.py install
 
-This will install the server components, including the server program
-``traad``.
+Both of these methods will install the server components. If you've installed `traad` into a Python 3 installation, the main server program will be called `traad3`. Otherwise it will just be called `traad`.
 
 emacs client components from packages
 -------------------------------------
