@@ -8,7 +8,7 @@ To install the Python parts of traad, you can use a number of methods. The first
 
     pip install traad
 
-If you need/want to install from source, just use the standard setup.py included with the repository::
+Alternatively, if you need/want to install from source, just use the standard setup.py included with the repository::
 
   cd <traad source directory>
   python setup.py install
