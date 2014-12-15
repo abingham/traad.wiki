@@ -5,12 +5,12 @@ Simple installation with Emacs
 ------------------------------
 
 For many emacs users, the simplest way to install the server and
-client is with `package.el` and the `traad-install-server`
-command. From inside Emacs, first install `traad`::
+client is with ``package.el`` and the ``traad-install-server``
+command. From inside Emacs, first install ``traad``::
 
     M-x package-install<RET>traad
 
-or, from elisp::
+or, using elisp::
 
     (package-install "traad")
 
@@ -22,30 +22,30 @@ When that finishes, you can install the Python server component with
 This will install the server into a virtual environment using
 `python-environment.el
 <https://github.com/tkf/emacs-python-environment>`_. The value of
-`python-environment-directory` will determine where the virtual
+``python-environment-directory`` will determine where the virtual
 environment is created. By default it's
-`~/.emacs.d/.python-environments`.
+``~/.emacs.d/.python-environments``.
 
 The name of the virtual environment is "traad" by default, but you can
-control this by setting `traad-environment-root`.
+control this by setting ``traad-environment-root``.
 
 The command used to create the virtual environment is in
-`python-environment-virtualenv` by default. You can control it by
-setting `traad-environment-virtualenv`.
+``python-environment-virtualenv`` by default. You can control it by
+setting ``traad-environment-virtualenv``.
 
 Supporting multiple versions of traad
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 If you need to support multiple versions of traad (e.g. Python 2 and
-Python 3), you can do this by running `traad-install-server` multiple
-times with different `traad-environment-root` and
-`traad-environment-virtualenv` values. The
-`traad-environment-virtualenv` setting can control which version of
+Python 3), you can do this by running ``traad-install-server`` multiple
+times with different ``traad-environment-root`` and
+``traad-environment-virtualenv`` values. The
+``traad-environment-virtualenv`` setting can control which version of
 Python is being used, and this in turn controls which version of
-Python will be supported by the installed `traad` server.
+Python will be supported by the installed ``traad`` server.
 
 Once you've got two installations of traad, you can switch between
-them by changing `traad-environment-root` and restarting the server.
+them by changing ``traad-environment-root`` and restarting the server.
 
 For example::
 
@@ -85,9 +85,9 @@ standard setup.py included with the repository::
   python setup.py install
 
 Both of these methods will install the server components. If you've
-installed `traad` into a Python 3 installation, the main server
-program will be called `traad3`. Otherwise it will just be called
-`traad`.
+installed ``traad`` into a Python 3 installation, the main server
+program will be called ``traad3``. Otherwise it will just be called
+``traad``.
 
 emacs client components from packages
 -------------------------------------
@@ -109,4 +109,4 @@ startup. You can get more details in the documentation in ``traad.el``
 itself.
 
 Make sure, of course, to install the traad dependencies as well. They
-are listed in the `Package-Requires` header in `traad.el`.
+are listed in the ``Package-Requires`` header in ``traad.el``.
