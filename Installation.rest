@@ -54,7 +54,7 @@ For example::
     (setq traad-environment-virtualenv '("virtualenv-2.7"))
     (traad-install-server)
 
-    ;; Then install for Python 2
+    ;; Then install for Python 3
     (setq traad-environment-root "traad3")
     (setq traad-environment-virtualenv '("virtualenv-3.4"))
     (traad-install-server)
