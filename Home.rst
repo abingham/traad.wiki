@@ -3,8 +3,8 @@ Traad is a client-server approach to using the
 involves two basic components:
 
  1. An XMLRPC server exposing the rope API, and
- 2. Client libraries (currently just emacs lisp) for talking to the
-    server
+ 2. Client libraries (currently just [emacs
+    lisp](https://github.com/abingham/emacs-traad)) for talking to the server
 
 The hope is that this approach will make it easier - at least in some
 cases - to use rope from various other tools.
